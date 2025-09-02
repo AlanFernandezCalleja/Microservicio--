@@ -1,0 +1,8 @@
+JSON del formato de un Curso.
+{
+  "docente": "Jhon Partiol",
+  "tiempo": "12 horas",
+  "precio": 150,
+  "descripcion": "Curso de C++",
+  "modulos": ["Introducción", "Configuracion de IDLE", "Compilador"]
+}
